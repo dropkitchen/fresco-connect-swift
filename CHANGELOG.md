@@ -184,3 +184,17 @@ SwiftPM does not special-case `0.x`: `from: "0.1.0"` admits `0.9.9`.
 | Pantry | 3.0.0 (built against) |
 | KitchenOS | 2.8.1 (built against) |
 | TCA | absent (compiled in) |
+
+## v2.0.0 — 2026-12-16
+
+| | |
+|---|---|
+| Checksum | `9289db7bd904f1191365b5f5b9936c5a985ba76e1be5f86e8f6148b822ae26ca` |
+| Zipped | 1.8M |
+| Device slice | 3.3M |
+| Simulator slice | 3.3M |
+| Built with | Xcode 27.2 |
+| Signed by | Apple Distribution: Adaptics Limited (RH9GNXSHK5) |
+| Pantry | 3.1.1 (built against) |
+| KitchenOS | 3.1.0 (built against) |
+| TCA | absent (compiled in) |

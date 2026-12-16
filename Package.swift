@@ -33,17 +33,17 @@ let package = Package(
     //
     // Ranges, not exact pins: a partner may depend on this package AND on fresco-recipe-edit-swift
     // directly, and SwiftPM fails a graph whose two paths to one identity disagree.
-    .package(url: "https://github.com/dropkitchen/fresco-recipe-edit-swift", "1.6.0" ..< "2.0.0"),
+    .package(url: "https://github.com/dropkitchen/fresco-recipe-edit-swift", "2.0.0" ..< "3.0.0"),
     // This range is not a free choice: it must be one the resolved RecipeEdit also accepts, so it
     // matches the KitchenOS range fresco-recipe-edit-swift declares. The two move together, never
     // one alone (spec §10).
-    .package(url: "https://github.com/dropkitchen/kitchenos-client-sdk-swift", "2.8.1" ..< "3.0.0")
+    .package(url: "https://github.com/dropkitchen/kitchenos-client-sdk-swift", "3.0.1" ..< "4.0.0")
   ],
   targets: [
     .binaryTarget(
       name: "FrescoConnectKit",
-      url: "https://github.com/dropkitchen/fresco-connect-swift/releases/download/v1.6.0/FrescoConnectKit.xcframework.zip",
-      checksum: "ef280589eeb81b021a6c681ec25aeac7688966836921371b9c5f2c7f810b6f2b"
+      url: "https://github.com/dropkitchen/fresco-connect-swift/releases/download/v2.0.0/FrescoConnectKit.xcframework.zip",
+      checksum: "9289db7bd904f1191365b5f5b9936c5a985ba76e1be5f86e8f6148b822ae26ca"
     ),
     .target(
       name: "FrescoConnectKitWrapper",
